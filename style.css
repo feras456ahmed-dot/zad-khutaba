@@ -1,0 +1,22 @@
+:root { --primary: #0f172a; --gold: #b4945c; --bg: #fdfcf9; }
+body { font-family: 'Tajawal', sans-serif; background-color: var(--bg); margin: 0; direction: rtl; }
+.container { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
+header { text-align: center; margin-bottom: 60px; }
+header h1 { font-family: 'Amiri', serif; font-size: 4rem; color: var(--primary); margin: 0; }
+.subtitle { color: var(--gold); font-size: 1.3rem; font-weight: bold; }
+.ornament { width: 100px; height: 4px; background: var(--gold); margin: 20px auto; }
+.search-area { max-width: 500px; margin: 0 auto 50px; }
+.search-area input { width: 100%; padding: 15px 25px; border-radius: 30px; border: 2px solid #e2e8f0; outline: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 30px; }
+.card { background: #fff; padding: 30px; border-radius: 8px; border-top: 6px solid var(--gold); box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+.card:hover { transform: translateY(-10px); }
+.card h3 { font-family: 'Amiri', serif; font-size: 1.8rem; color: var(--primary); }
+.btn-group { display: flex; gap: 10px; margin-top: 20px; }
+.btn { flex: 1; padding: 10px; border: none; cursor: pointer; font-weight: bold; font-family: 'Tajawal'; }
+.btn-read { background: var(--primary); color: white; }
+.btn-pdf { border: 2px solid var(--gold); color: var(--gold); background: transparent; }
+.overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 1000; backdrop-filter: blur(5px); }
+.modal-content { background: #fff; width: 90%; max-width: 800px; margin: 30px auto; padding: 40px; height: 80vh; overflow-y: auto; border-radius: 8px; }
+.modal-header { display: flex; justify-content: space-between; border-bottom: 2px solid var(--gold); margin-bottom: 20px; }
+.close-btn { background: none; border: none; font-size: 2.5rem; cursor: pointer; }
+#modal-body { font-family: 'Amiri', serif; font-size: 1.5rem; line-height: 2.2; white-space: pre-wrap; }

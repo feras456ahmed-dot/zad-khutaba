@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8"><title>زَادُ الخُطَبَاء | الشيخ محمد الشقيري</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay" id="modal" onclick="closeModal()"><div class="modal-content" onclick="event.stopPropagation()"><div class="modal-header"><h2 id="modal-title"></h2><button class="close-btn" onclick="closeModal()">&times;</button></div><div id="modal-body"></div><div class="modal-footer"><button class="btn btn-pdf" id="downloadBtnInModal">تحميل نسخة PDF</button></div></div></div>
+    <div class="container"><header data-aos="zoom-in"><h1>زَادُ الخُطَبَاء</h1><div class="subtitle">موسوعة خطب الشيخ محمد بن ناصر الشقيري</div><div class="ornament"></div></header>
+    <div class="search-area" data-aos="fade-up"><input type="text" id="searchInput" placeholder="ابحث عن عنوان خطبة..." onkeyup="filterKhutbahs()"></div>
+    <main id="khutbah-grid" class="grid"></main></div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script src="script.js"></script>
+</body></html>
